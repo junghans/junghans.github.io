@@ -40,7 +40,7 @@ table td:first-of-type {
 }
 </style>
 
-| Feb. 2021 - Present    | Group Leader, Applied Computer Science Group, Computing and Artificial Intelligence Division (formerly Computer, Computational, and Statistical Sciences Division), Los Alamos National Lab
+| Feb. 2021 - Present    | Group Leader, Applied Computer Science Group, Computing, Algorithms, and Inference Division (formerly Computer, Computational, and Statistical Sciences Division), Los Alamos National Lab
 | Jul. 2025 - Present    | Member of the Mid-Range Computing Council, Los Alamos National Lab
 | Feb. 2016 - Present    | CNLS Affiliate, Center for Nonlinear Studies, Theoretical Division, Los Alamos National Lab
 | Jul. 2026 - Sep. 2026  | Deputy Division Leader (acting), Computing and Artificial Intelligence Division, Los Alamos National Lab
